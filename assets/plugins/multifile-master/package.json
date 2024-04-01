@@ -5,9 +5,9 @@
   "description": "jQuery Multiple File Selection Plugin",
   "main": "jquery.MultiFile.js",
   "scripts": {
-    "dev": "grunt watch",
+    "dev": "node init && grunt watch",
     "test": "grunt all test",
-    "build": "grunt build",
+    "build": "node init && grunt build",
     "document": "grunt doc"
   },
   "repository": {
